@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="סימולציית מבחן אמיר&quot;ם / אמירנט מלאה — 100 שאלות מקוריות, טיימר, ציון משוער בסולם 50–150 ופתרונות מלאים עם הסברים בעברית.">
+<meta name="theme-color" content="#312e81">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="סימולציית אמיר&quot;ם / אמירנט — 100 שאלות">
+<meta property="og:description" content="מבחן תרגול מלא: השלמת משפטים, ניסוח מחדש והבנת הנקרא. ציון משוער ורמת פטור אקדמית בסיום.">
+<meta property="og:locale" content="he_IL">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E">
+<title>סימולציית אמיר״ם</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700;800&display=swap');
+
+/* ---------- reset ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: #f1f5f9; color: #1e293b;
+  font-family: 'Assistant', 'Segoe UI', 'Arial', sans-serif; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { margin: 0; font-size: inherit; font-weight: inherit; }
+p { margin: 0; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+button:focus-visible { outline: 3px solid #4f46e5; outline-offset: 2px; }
+
+.en-text { direction: ltr; text-align: left;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+
+/* ---------- layout ---------- */
+.flex { display: flex; }
+.grid { display: grid; }
+.block { display: block; }
+.inline-block { display: inline-block; }
+.hidden { display: none; }
+.flex-col { flex-direction: column; }
+.flex-grow { flex-grow: 1; }
+.shrink-0 { flex-shrink: 0; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.min-h-screen { min-height: 100vh; }
+.sticky { position: sticky; }
+.top-0 { top: 0; }
+.z-50 { z-index: 50; }
+.overflow-hidden { overflow: hidden; }
+.overflow-y-auto { overflow-y: auto; }
+
+.grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+.grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid-cols-10 { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+
+.gap-1 { gap: .25rem; }
+.gap-1\.5 { gap: .375rem; }
+.gap-2 { gap: .5rem; }
+.gap-3 { gap: .75rem; }
+.gap-4 { gap: 1rem; }
+.gap-6 { gap: 1.5rem; }
+
+.mx-auto { margin-left: auto; margin-right: auto; }
+.max-w-2xl { max-width: 42rem; }
+.max-w-4xl { max-width: 56rem; }
+.max-w-5xl { max-width: 64rem; }
+.max-h-72 { max-height: 18rem; }
+.w-full { width: 100%; }
+.w-64 { width: 16rem; }
+.w-6 { width: 1.5rem; }
+.h-6 { height: 1.5rem; }
+.w-2\.5 { width: .625rem; }
+.h-2\.5 { height: .625rem; }
+.h-full { height: 100%; }
+.w-\[1\%\] { width: 1%; }
+
+/* spacing */
+.p-2\.5 { padding: .625rem; }
+.p-3\.5 { padding: .875rem; }
+.p-4 { padding: 1rem; }
+.p-5 { padding: 1.25rem; }
+.p-6 { padding: 1.5rem; }
+.p-8 { padding: 2rem; }
+.px-3 { padding-left: .75rem; padding-right: .75rem; }
+.px-4 { padding-left: 1rem; padding-right: 1rem; }
+.px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+.px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+.px-8 { padding-left: 2rem; padding-right: 2rem; }
+.px-2\.5 { padding-left: .625rem; padding-right: .625rem; }
+.px-3\.5 { padding-left: .875rem; padding-right: .875rem; }
+.py-1 { padding-top: .25rem; padding-bottom: .25rem; }
+.py-1\.5 { padding-top: .375rem; padding-bottom: .375rem; }
+.py-2\.5 { padding-top: .625rem; padding-bottom: .625rem; }
+.py-3 { padding-top: .75rem; padding-bottom: .75rem; }
+.py-3\.5 { padding-top: .875rem; padding-bottom: .875rem; }
+.py-6 { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+.pt-2 { padding-top: .5rem; }
+.pt-4 { padding-top: 1rem; }
+.pt-6 { padding-top: 1.5rem; }
+.mb-1 { margin-bottom: .25rem; }
+.mb-1\.5 { margin-bottom: .375rem; }
+.mb-2 { margin-bottom: .5rem; }
+.mb-3 { margin-bottom: .75rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mb-6 { margin-bottom: 1.5rem; }
+.mt-1 { margin-top: .25rem; }
+.mt-2 { margin-top: .5rem; }
+.mt-6 { margin-top: 1.5rem; }
+.mt-8 { margin-top: 2rem; }
+.my-6 { margin-top: 1.5rem; margin-bottom: 1.5rem; }
+.my-8 { margin-top: 2rem; margin-bottom: 2rem; }
+
+.space-y-2 > * + * { margin-top: .5rem; }
+.space-y-3 > * + * { margin-top: .75rem; }
+.space-y-4 > * + * { margin-top: 1rem; }
+.space-y-6 > * + * { margin-top: 1.5rem; }
+.space-y-8 > * + * { margin-top: 2rem; }
+.space-x-3.space-x-reverse > * + * { margin-right: .75rem; margin-left: 0; }
+
+/* ---------- type ---------- */
+.text-xs { font-size: .75rem; line-height: 1rem; }
+.text-sm { font-size: .875rem; line-height: 1.25rem; }
+.text-base { font-size: 1rem; line-height: 1.5rem; }
+.text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+.text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+.text-2xl { font-size: 1.5rem; line-height: 2rem; }
+.text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+.text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+.text-5xl { font-size: 3rem; line-height: 1; }
+.text-6xl { font-size: 3.75rem; line-height: 1; }
+.font-medium { font-weight: 500; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
+.font-extrabold { font-weight: 800; }
+.font-black { font-weight: 800; }
+.font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums; }
+.uppercase { text-transform: uppercase; }
+.tracking-wider { letter-spacing: .05em; }
+.tracking-widest { letter-spacing: .1em; }
+.leading-relaxed { line-height: 1.625; }
+.leading-snug { line-height: 1.375; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+.text-center { text-align: center; }
+
+/* ---------- color ---------- */
+.bg-white { background-color: #ffffff; }
+.bg-slate-50 { background-color: #f8fafc; }
+.bg-slate-100 { background-color: #f1f5f9; }
+.bg-slate-200 { background-color: #e2e8f0; }
+.bg-slate-800 { background-color: #1e293b; }
+.bg-indigo-50 { background-color: #eef2ff; }
+.bg-indigo-600 { background-color: #4f46e5; }
+.bg-indigo-800 { background-color: #3730a3; }
+.bg-indigo-900 { background-color: #312e81; }
+.bg-indigo-950 { background-color: #1e1b4b; }
+.bg-amber-100 { background-color: #fef3c7; }
+.bg-amber-400 { background-color: #fbbf24; }
+.bg-emerald-50 { background-color: #ecfdf5; }
+.bg-emerald-100 { background-color: #d1fae5; }
+.bg-emerald-600 { background-color: #059669; }
+.bg-rose-50 { background-color: #fff1f2; }
+.bg-rose-100 { background-color: #ffe4e6; }
+.bg-gradient-to-tr.from-indigo-900.to-indigo-700 { background-image: linear-gradient(to top right, #312e81, #4338ca); }
+
+.text-white { color: #ffffff; }
+.text-slate-500 { color: #64748b; }
+.text-slate-600 { color: #475569; }
+.text-slate-700 { color: #334155; }
+.text-slate-800 { color: #1e293b; }
+.text-slate-900 { color: #0f172a; }
+.text-indigo-200 { color: #c7d2fe; }
+.text-indigo-600 { color: #4f46e5; }
+.text-indigo-700 { color: #4338ca; }
+.text-indigo-900 { color: #312e81; }
+.text-indigo-950 { color: #1e1b4b; }
+.text-amber-300 { color: #fcd34d; }
+.text-amber-400 { color: #fbbf24; }
+.text-amber-600 { color: #d97706; }
+.text-amber-800 { color: #92400e; }
+.text-amber-950 { color: #451a03; }
+.text-emerald-600 { color: #059669; }
+.text-emerald-800 { color: #065f46; }
+.text-emerald-900 { color: #064e3b; }
+.text-emerald-950 { color: #022c22; }
+.text-rose-800 { color: #9f1239; }
+.text-rose-900 { color: #881337; }
+.text-rose-950 { color: #4c0519; }
+
+/* ---------- borders ---------- */
+.border, .border-t { border-style: solid; border-color: #e2e8f0; }
+.border { border-width: 1px; }
+.border-t { border-width: 0; border-top-width: 1px; }
+.border-slate-100 { border-color: #f1f5f9; }
+.border-slate-200 { border-color: #e2e8f0; }
+.border-slate-300 { border-color: #cbd5e1; }
+.border-indigo-600 { border-color: #4f46e5; }
+.border-indigo-700 { border-color: #4338ca; }
+.border-amber-400 { border-color: #fbbf24; }
+.border-emerald-200 { border-color: #a7f3d0; }
+.border-emerald-300 { border-color: #6ee7b7; }
+.border-emerald-400 { border-color: #34d399; }
+.border-emerald-500 { border-color: #10b981; }
+.border-rose-200 { border-color: #fecdd3; }
+.border-rose-300 { border-color: #fda4af; }
+.border-rose-400 { border-color: #fb7185; }
+.border-rose-500 { border-color: #f43f5e; }
+.border-current { border-color: currentColor; }
+
+.rounded { border-radius: .25rem; }
+.rounded-lg { border-radius: .5rem; }
+.rounded-xl { border-radius: .75rem; }
+.rounded-2xl { border-radius: 1rem; }
+.rounded-full { border-radius: 9999px; }
+
+.shadow-sm { box-shadow: 0 1px 2px 0 rgba(15, 23, 42, .06); }
+.shadow-md { box-shadow: 0 4px 6px -1px rgba(15, 23, 42, .1), 0 2px 4px -2px rgba(15, 23, 42, .1); }
+.shadow-lg { box-shadow: 0 10px 15px -3px rgba(15, 23, 42, .1), 0 4px 6px -4px rgba(15, 23, 42, .1); }
+.shadow-xl { box-shadow: 0 20px 25px -5px rgba(15, 23, 42, .1), 0 8px 10px -6px rgba(15, 23, 42, .1); }
+.ring-2.ring-indigo-600.ring-offset-1 { box-shadow: 0 0 0 1px #ffffff, 0 0 0 3px #4f46e5; }
+
+/* ---------- interaction ---------- */
+.transition { transition: background-color .15s ease, color .15s ease, border-color .15s ease, box-shadow .15s ease, transform .15s ease; }
+.transition-all { transition: all .3s ease; }
+.duration-300 { transition-duration: .3s; }
+
+.hover\:bg-indigo-700:hover { background-color: #4338ca; }
+.hover\:bg-slate-900:hover { background-color: #0f172a; }
+.hover\:bg-slate-50:hover { background-color: #f8fafc; }
+.hover\:bg-slate-300:hover { background-color: #cbd5e1; }
+.hover\:bg-amber-50:hover { background-color: #fffbeb; }
+.hover\:bg-amber-500:hover { background-color: #f59e0b; }
+.hover\:bg-emerald-700:hover { background-color: #047857; }
+.hover\:text-amber-600:hover { color: #d97706; }
+.transform.hover\:-translate-y-0\.5:hover { transform: translateY(-.125rem); }
+
+button:disabled { cursor: default; }
+.disabled\:opacity-40:disabled { opacity: .4; }
+.disabled\:cursor-not-allowed:disabled { cursor: not-allowed; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+
+/* ---------- breakpoints ---------- */
+@media (min-width: 640px) {
+  .sm\:inline { display: inline; }
+  .sm\:flex-row { flex-direction: row; }
+  .sm\:p-8 { padding: 2rem; }
+  .sm\:text-base { font-size: 1rem; line-height: 1.5rem; }
+  .sm\:text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+  .sm\:w-80 { width: 20rem; }
+  .sm\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .sm\:grid-cols-20 { grid-template-columns: repeat(20, minmax(0, 1fr)); }
+}
+@media (min-width: 768px) {
+  .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+</style>
+</head>
+<body>
+
+<div dir="rtl" class="bg-slate-100 text-slate-800 min-h-screen flex flex-col">
+
+  <!-- Header -->
+  <header class="bg-indigo-900 text-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="flex items-center space-x-3 space-x-reverse">
+        <span class="text-2xl font-black tracking-wider text-amber-400">AMIRANET</span>
+        <span class="text-sm bg-indigo-800 px-2.5 py-1 rounded-full border border-indigo-700 hidden sm:inline">סימולציה מקיפה (100 שאלות)</span>
+      </div>
+      <div id="header-stats" class="flex items-center gap-4 text-sm font-semibold">
+        <div id="timer-display" class="bg-indigo-950 px-3 py-1.5 rounded-lg border border-indigo-700 text-amber-300 font-mono text-base">
+          ⏱️ 00:00
+        </div>
+        <div class="bg-indigo-800 px-3 py-1.5 rounded-lg border border-indigo-700">
+          שאלה <span id="current-q-num" class="text-amber-300">1</span> / 100
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="max-w-4xl mx-auto px-4 py-6 flex-grow w-full">
+
+    <!-- Welcome / Start Screen -->
+    <div id="welcome-screen" class="bg-white rounded-2xl shadow-xl p-8 border border-slate-200 text-center space-y-6">
+      <div class="inline-block p-4 bg-indigo-50 text-indigo-700 rounded-full text-4xl mb-2">🎓</div>
+      <h1 class="text-3xl font-extrabold text-slate-900">סימולציית מבחן אמיר"ם / אמירנט המלאה</h1>
+      <p class="text-slate-600 text-lg max-w-2xl mx-auto">
+        מבחן תרגול מקיף הכולל <strong>100 שאלות מקוריות</strong> ברמות קושי שונות. בסיום המבחן תקבלו ציון משוער (בטווח 50–150), פירוט רמת הפטור האקדמית, ופתרונות מלאים עם הסברים בעברית.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-2xl mx-auto my-6 text-right">
+        <div class="bg-slate-50 border border-slate-200 p-4 rounded-xl">
+          <div class="text-indigo-600 font-bold text-lg mb-1">🔤 Sentence Completion</div>
+          <div class="text-slate-600 text-sm">השלמת משפטים ואוצר מילים מתקדם (שאלות 1-45)</div>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 p-4 rounded-xl">
+          <div class="text-indigo-600 font-bold text-lg mb-1">🔄 Restatement</div>
+          <div class="text-slate-600 text-sm">ניסוח מחדש והבנה תחבירית (שאלות 46-75)</div>
+        </div>
+        <div class="bg-slate-50 border border-slate-200 p-4 rounded-xl">
+          <div class="text-indigo-600 font-bold text-lg mb-1">📖 Reading Comprehension</div>
+          <div class="text-slate-600 text-sm">קטעי קריאה אקדמיים ושאלות עומק (שאלות 76-100)</div>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row justify-center gap-4 pt-4">
+        <button onclick="startQuiz('exam')" class="px-8 py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl shadow-lg transition transform hover:-translate-y-0.5">
+          🎯 התחל במצב מבחן (עם הגבלת זמן)
+        </button>
+        <button onclick="startQuiz('practice')" class="px-8 py-3.5 bg-slate-800 hover:bg-slate-900 text-white font-bold rounded-xl shadow-lg transition transform hover:-translate-y-0.5">
+          📖 התחל במצב תרגול חופשי
+        </button>
+      </div>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="hidden space-y-6">
+
+      <!-- Progress Bar -->
+      <div class="bg-white rounded-xl shadow-sm p-4 border border-slate-200">
+        <div class="flex justify-between text-xs font-bold text-slate-500 mb-1.5">
+          <span id="section-title">חלק 1: השלמת משפטים (Sentence Completion)</span>
+          <span id="progress-percent">1%</span>
+        </div>
+        <div class="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
+          <div id="progress-bar" class="bg-indigo-600 h-full transition-all duration-300 w-[1%]"></div>
+        </div>
+      </div>
+
+      <!-- Question Card -->
+      <div class="bg-white rounded-2xl shadow-xl p-6 sm:p-8 border border-slate-200">
+
+        <!-- Reading Passage (if applicable) -->
+        <div id="passage-container" class="hidden mb-6 p-5 bg-slate-50 rounded-xl border border-slate-200 text-slate-800 leading-relaxed max-h-72 overflow-y-auto en-text">
+          <h4 id="passage-title" class="font-bold text-indigo-900 text-base mb-2"></h4>
+          <p id="passage-body" class="text-sm sm:text-base"></p>
+        </div>
+
+        <!-- Question Prompt -->
+        <div class="mb-6">
+          <div class="text-xs font-bold uppercase tracking-wider text-indigo-600 mb-1" id="q-category">QUESTION 1</div>
+          <div id="q-text" class="en-text text-lg sm:text-xl font-medium text-slate-900 leading-snug"></div>
+        </div>
+
+        <!-- Options List -->
+        <div id="options-container" class="space-y-3 en-text">
+          <!-- Dynamic Buttons -->
+        </div>
+
+        <!-- Instant Feedback (Practice Mode only) -->
+        <div id="practice-feedback" class="hidden mt-6 p-4 rounded-xl border text-right">
+          <div id="practice-feedback-title" class="font-bold text-base mb-1"></div>
+          <div id="practice-feedback-rationale" class="text-slate-700 text-sm leading-relaxed"></div>
+        </div>
+
+        <!-- Navigation Controls -->
+        <div class="flex justify-between items-center mt-8 pt-6 border-t border-slate-100">
+          <button id="prev-btn" onclick="prevQuestion()" class="px-5 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-semibold hover:bg-slate-50 transition disabled:opacity-40 disabled:cursor-not-allowed">
+            ⬅️ הקודם
+          </button>
+
+          <div class="flex gap-2">
+            <button id="flag-btn" onclick="toggleFlag()" class="px-3.5 py-2.5 rounded-xl border border-slate-200 text-slate-500 hover:text-amber-600 hover:bg-amber-50 transition text-sm">
+              🚩 סמן לבדיקה
+            </button>
+            <button id="next-btn" onclick="nextQuestion()" class="px-6 py-2.5 bg-indigo-600 text-white font-bold rounded-xl hover:bg-indigo-700 shadow-md transition">
+              הבא ➡️
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Question Grid Navigator -->
+      <div class="bg-white rounded-xl shadow-sm p-4 border border-slate-200">
+        <div class="flex justify-between items-center mb-3">
+          <span class="text-xs font-bold text-slate-500">מפת שאלות (לחצו למעבר מהיר):</span>
+          <div class="flex gap-3 text-xs text-slate-500">
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 bg-indigo-600 rounded-full inline-block"></span> נענה</span>
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 bg-amber-400 rounded-full inline-block"></span> מסומן</span>
+            <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 bg-slate-200 rounded-full inline-block"></span> טרם נענה</span>
+          </div>
+        </div>
+        <div id="q-nav-grid" class="grid grid-cols-10 sm:grid-cols-20 gap-1.5 text-xs font-mono">
+          <!-- 100 buttons populated by script -->
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Results Screen -->
+    <div id="results-screen" class="hidden space-y-8">
+
+      <div class="bg-white rounded-2xl shadow-xl p-8 border border-slate-200 text-center">
+        <span class="text-5xl">🏆</span>
+        <h2 class="text-3xl font-extrabold text-slate-900 mt-2">תוצאות הסימולציה</h2>
+        <p class="text-slate-500 text-sm">סיכום מלא של 100 שאלות המבחן</p>
+
+        <!-- Score Big Display -->
+        <div class="my-8 flex flex-col sm:flex-row justify-center items-center gap-6">
+          <div class="bg-gradient-to-tr from-indigo-900 to-indigo-700 text-white rounded-2xl p-6 shadow-xl w-64 text-center">
+            <div class="text-xs uppercase tracking-widest text-indigo-200 font-bold mb-1">ציון אמיר"ם משוער</div>
+            <div id="score-val" class="text-6xl font-black text-amber-300">---</div>
+            <div class="text-xs text-indigo-200 mt-1">טווח ציונים (50 - 150)</div>
+          </div>
+
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 w-full sm:w-80 text-right space-y-2">
+            <div class="text-xs text-slate-500 font-bold">רמה אקדמית משוערת:</div>
+            <div id="academic-level" class="text-xl font-bold text-indigo-950">פטור מלימודי אנגלית</div>
+            <div id="academic-desc" class="text-xs text-slate-600 leading-relaxed"></div>
+          </div>
+        </div>
+
+        <!-- Breakdown Stats -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center pt-2">
+          <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <div class="text-slate-500 text-xs font-bold">תשובות נכונות</div>
+            <div id="stat-correct" class="text-2xl font-black text-emerald-600 mt-1">0/100</div>
+          </div>
+          <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <div class="text-slate-500 text-xs font-bold">אחוז דיוק</div>
+            <div id="stat-percent" class="text-2xl font-black text-indigo-600 mt-1">0%</div>
+          </div>
+          <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <div class="text-slate-500 text-xs font-bold">זמן כולל</div>
+            <div id="stat-time" class="text-2xl font-black text-slate-800 mt-1">00:00</div>
+          </div>
+          <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <div class="text-slate-500 text-xs font-bold">שאלות שלא נענו</div>
+            <div id="stat-unanswered" class="text-2xl font-black text-amber-600 mt-1">0</div>
+          </div>
+        </div>
+
+        <div class="flex justify-center gap-4 mt-8">
+          <button onclick="toggleReviewMode()" class="px-6 py-3 bg-indigo-600 text-white font-bold rounded-xl hover:bg-indigo-700 shadow-md transition">
+            🔍 צפה בפתרונות והסברים מלאים
+          </button>
+          <button onclick="restartQuiz()" class="px-6 py-3 bg-slate-200 text-slate-700 font-bold rounded-xl hover:bg-slate-300 transition">
+            🔄 התחל סימולציה מחדש
+          </button>
+        </div>
+      </div>
+
+      <!-- Solutions Review Area -->
+      <div id="solutions-area" class="hidden space-y-4">
+        <h3 class="text-xl font-bold text-slate-900 mb-4 text-right">סקירת שאלות והסברים (1-100):</h3>
+        <div id="solutions-list" class="space-y-4">
+          <!-- Dynamic review cards -->
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
+
+<!-- Script with Full 100 Questions Database and Quiz Engine -->
+<script>
+  document.documentElement.setAttribute('dir', 'rtl');
+  document.documentElement.setAttribute('lang', 'he');
+
+  /* Full 100 Questions Data for Amiram/Amiranet Simulation */
+  const passages = {
+    p1: {
+      title: "Passage 1: The Evolution of Bioluminescence (Questions 76-80)",
+      text: "Bioluminescence, the emission of light by living organisms, is a widespread phenomenon in the marine realm. While primarily observed in deep-sea creatures such as anglerfish and jellyfish, it also manifests in terrestrial species like fireflies and certain fungi. The biochemical reaction underlying bioluminescence typically involves two vital components: a light-emitting pigment called luciferin and an enzyme known as luciferase. When luciferin reacts with oxygen in the presence of luciferase, light is generated with extraordinary efficiency, producing virtually no heat. Organisms have evolved this striking trait for diverse ecological purposes, including predator deterrence, communication, camouflage through counterillumination, and luring prey into striking range. Contemporary researchers are now harnessing these bioluminescent enzymes in biotechnology, particularly for bio-imaging and monitoring cellular processes in real time."
+    },
+    p2: {
+      title: "Passage 2: Urban Green Spaces and Cognitive Health (Questions 81-85)",
+      text: "In an era of rapid global urbanization, psychological and cognitive researchers have increasingly focused on the effects of natural environments within cities. Recent epidemiological studies indicate that regular exposure to urban green spaces—such as parks, rooftop gardens, and tree-lined boulevards—correlates strongly with diminished levels of cortisol, a primary stress biomarker. Furthermore, the 'Attention Restoration Theory' suggests that natural settings invoke involuntary attention, allowing the brain's capacity for focused, directed attention to replenish. Conversely, highly urbanized, concrete-dense environments bombard individuals with continuous cognitive stimuli, leading to mental fatigue and heightened susceptibility to anxiety. Consequently, modern urban planners are integrating biophilic design principles into municipal infrastructure to bolster public mental health."
+    },
+    p3: {
+      title: "Passage 3: The Architecture of Medieval Cathedrals (Questions 86-90)",
+      text: "The transition from Romanesque to Gothic architecture in the 12th century marked a profound structural revolution in European cathedral construction. Romanesque buildings were characterized by thick, massive masonry walls, sturdy rounded arches, and modest window apertures, which together imparted a heavy, fortress-like ambiance. Gothic master builders solved these spatial limitations by introducing three interconnected engineering innovations: the pointed arch, the ribbed vault, and the external flying buttress. The flying buttress, in particular, redistributed the tremendous lateral thrust of high masonry vaults outward onto exterior piers. This engineering breakthrough liberated wall space from bearing structural weight, enabling architects to install expansive stained-glass windows that flooded the sanctuaries with celestial light."
+    },
+    p4: {
+      title: "Passage 4: The Mystery of Deep-Sea Hydrothermal Vents (Questions 91-95)",
+      text: "Prior to the 1977 discovery of hydrothermal vents along the Galápagos Rift, biologists universally presumed that all life on Earth fundamentally depended on solar energy through photosynthesis. Vent ecosystems, flourishing thousands of meters below the ocean surface in utter darkness and under crushing hydrostatic pressure, overturned this biological paradigm. These geothermal vents spew mineral-rich fluids exceeding 350°C into the frigid abyssal water. At the foundation of the food web are chemotrophic bacteria that synthesize organic molecules by oxidizing hydrogen sulfide. These chemosynthetic microbes sustain bizarre macroscopic communities, including two-meter-long tube worms (Riftia pachyptila) lacking digestive tracts, predatory crabs, and unique species of octopuses, proving that complex life can thrive entirely independent of sunlight."
+    },
+    p5: {
+      title: "Passage 5: Microplastics in Global Ecosystems (Questions 96-100)",
+      text: "Microplastics—synthetic polymer particles measuring less than five millimeters in diameter—have emerged as one of the most pervasive anthropogenic contaminants of the twenty-first century. These particles are categorized as either primary microplastics, manufactured intentionally for cosmetic or industrial purposes, or secondary microplastics, which result from the environmental degradation of larger plastic debris under ultraviolet radiation and mechanical weathering. Because of their minute size and chemical resilience, microplastics readily infiltrate freshwater, marine, and terrestrial ecosystems. Aquatic organisms frequently mistake these synthetic fragments for food, leading to physical obstruction of digestive organs and the biomagnification of toxic chemical additives across trophic levels, ultimately entering the human food supply."
+    }
+  };
+
+  // 100 Real Amiram style questions
+  const questions = [
+    // 1-45: Sentence Completions
+    { id: 1, type: "sc", text: "The ancient fortress was built on a steep cliff to make it completely _______ to enemy invaders.", options: ["accessible", "inaccessible", "tolerable", "negligible"], correct: 1, explanation: "'inaccessible' פירושו בלתי נגיש. המבצר נבנה על צוק תלול כדי להיות בלתי נגיש לפולשים." },
+    { id: 2, type: "sc", text: "Due to the heavy snowstorm, the airline was forced to _______ all departing flights.", options: ["accelerate", "cancel", "commence", "elevate"], correct: 1, explanation: "'cancel' פירושו לבטל. בעקבות סופת השלגים, חברת התעופה נאלצה לבטל את כל הטיסות." },
+    { id: 3, type: "sc", text: "Although the two sisters look identical, their personalities are _______ different.", options: ["vastly", "scarcely", "narrowly", "hesitantly"], correct: 0, explanation: "'vastly' פירושו במידה רבה / באופן עצום. למרות שהן דומות חיצונית, אישיותן שונה בתכלית." },
+    { id: 4, type: "sc", text: "The museum’s newest exhibit features an extraordinary collection of _______ Roman coins.", options: ["fragile", "ancient", "futuristic", "contemporary"], correct: 1, explanation: "'ancient' פירושו עתיק. התערוכה כוללת אוסף של מטבעות רומיים עתיקים." },
+    { id: 5, type: "sc", text: "Scientists are searching for renewable energy sources that will not _______ natural resources.", options: ["deplete", "nourish", "generate", "expand"], correct: 0, explanation: "'deplete' פירושו לכלות או לרוקן. המדענים מחפשים מקורות שלא יכלו את משאבי הטבע." },
+    { id: 6, type: "sc", text: "The committee reached a _______ decision after several hours of intense debate.", options: ["hostile", "unanimous", "reluctant", "tentative"], correct: 1, explanation: "'unanimous' פירושו פה אחד. הוועדה הגיעה להחלטה פה אחד לאחר דיון סוער." },
+    { id: 7, type: "sc", text: "Plants absorb water through their roots and _______ it to their leaves.", options: ["transport", "postpone", "conceal", "demolish"], correct: 0, explanation: "'transport' פירושו להוביל/להעביר. צמחים קולטים מים ומעבירים אותם לעלים." },
+    { id: 8, type: "sc", text: "The doctor recommended a diet rich in vitamins to help _______ the patient's immune system.", options: ["diminish", "strengthen", "interfere", "compromise"], correct: 1, explanation: "'strengthen' פירושו לחזק. הרופא המליץ על תזונה עשירה בויטמינים כדי לחזק את המערכת החיסונית." },
+    { id: 9, type: "sc", text: "Despite facing many obstacles, she remained _______ and eventually achieved her goal.", options: ["indifferent", "persistent", "submissive", "negligent"], correct: 1, explanation: "'persistent' פירושו עקשן, מתמיד. למרות המכשולים, היא התמידה והשיגה את מטרתה." },
+    { id: 10, type: "sc", text: "The company's profits increased _______ following the launch of its revolutionary product.", options: ["dramatically", "trivially", "reluctantly", "rigidly"], correct: 0, explanation: "'dramatically' פירושו באופן דרמטי/משמעותי. רווחי החברה עלו באופן דרמטי." },
+    { id: 11, type: "sc", text: "Many species of migratory birds travel thousands of miles to escape the _______ winter conditions.", options: ["mild", "harsh", "pleasant", "hospitable"], correct: 1, explanation: "'harsh' פירושו קשה, אכזרי, קפדני. ציפורים נודדות כדי לברוח מתנאי החורף הקשים." },
+    { id: 12, type: "sc", text: "The novel was so _______ that readers found it almost impossible to put down.", options: ["tedious", "captivating", "monotonous", "repulsive"], correct: 1, explanation: "'captivating' פירושו שובה לב, מרתק. הרומן היה כל כך מרתק שלא ניתן היה להניחו." },
+    { id: 13, type: "sc", text: "Archaeologists discovered artifacts that provide valuable _______ into daily life in prehistoric times.", options: ["insight", "illusion", "distraction", "suspicion"], correct: 0, explanation: "'insight' פירושו תובנה / הבנה מעמיקה לגבי חיי היומיום." },
+    { id: 14, type: "sc", text: "Because the evidence was _______, the judge dismissed the case immediately.", options: ["conclusive", "insufficient", "irrefutable", "compelling"], correct: 1, explanation: "'insufficient' פירושו בלתי מספיק. כיוון שהראיות לא הספיקו, השופט ביטל את התיק." },
+    { id: 15, type: "sc", text: "The new highway was designed to _______ traffic congestion in the metropolitan center.", options: ["alleviate", "intensify", "accumulate", "manufacture"], correct: 0, explanation: "'alleviate' פירושו להקל או לשכך. הכביש המהיר נועד להקל על עומסי התנועה." },
+    { id: 16, type: "sc", text: "In order to _______ the contract, both parties must sign it before a notary.", options: ["invalidate", "ratify", "rescind", "violate"], correct: 1, explanation: "'ratify' פירושו לאשרר / לתת תוקף רשמי לחוזה." },
+    { id: 17, type: "sc", text: "The desert fox has evolved long ears that help _______ excess body heat.", options: ["dissipate", "accumulate", "absorb", "generate"], correct: 0, explanation: "'dissipate' פירושו לפזר או לפוגג (חום גוף עודף)." },
+    { id: 18, type: "sc", text: "Her speech was clear and _______, leaving no doubt about her intentions.", options: ["ambiguous", "lucid", "vague", "evasive"], correct: 1, explanation: "'lucid' פירושו צלול, נהיר וברור." },
+    { id: 19, type: "sc", text: "The sudden drop in temperature was a _______ for the severe frost that destroyed the crops.", options: ["precursor", "consequence", "hindrance", "remedy"], correct: 0, explanation: "'precursor' פירושו אות מבשר, סימן מקדים (לפני הקרה)." },
+    { id: 20, type: "sc", text: "The government took drastic measures to _______ the spread of the contagious disease.", options: ["facilitate", "curb", "foster", "prolong"], correct: 1, explanation: "'curb' פירושו לרסן, לבלום או להגביל." },
+    { id: 21, type: "sc", text: "His modest demeanor did not _______ with his astonishing international fame.", options: ["accord", "dispute", "clash", "diverge"], correct: 0, explanation: "'accord with' פירושו להתאים או להתיישב עם (לא תאם את פרסומו העצום)." },
+    { id: 22, type: "sc", text: "The artist was known for her _______ style, incorporating elements from multiple traditions.", options: ["eclectic", "uniform", "monolithic", "rigid"], correct: 0, explanation: "'eclectic' פירושו אקלקטי, לקטני, המשלב ממגוון סגנונות." },
+    { id: 23, type: "sc", text: "The judge warned the witness not to give _______ answers during cross-examination.", options: ["candid", "evasive", "precise", "direct"], correct: 1, explanation: "'evasive' פירושו חמקמק (מתחמק מתשובה ישירה)." },
+    { id: 24, type: "sc", text: "Over the years, the metal bridge began to _______ due to constant exposure to saltwater.", options: ["corrode", "flourish", "solidify", "expand"], correct: 0, explanation: "'corrode' פירושו להחליד, להיאכל עקב קורוזיה." },
+    { id: 25, type: "sc", text: "The philanthropist made a _______ donation that funded the construction of the hospital wing.", options: ["meager", "munificent", "petty", "trivial"], correct: 1, explanation: "'munificent' פירושו נדיב ביותר, רחב לב." },
+    { id: 26, type: "sc", text: "Astronomers were surprised by the _______ brightness of the newly discovered supernova.", options: ["unprecedented", "negligible", "customary", "typical"], correct: 0, explanation: "'unprecedented' פירושו חסר תקדים (עוצמת הארה חסרת תקדים)." },
+    { id: 27, type: "sc", text: "The prime minister tried to _______ the fears of the public regarding the economic downturn.", options: ["allay", "aggravate", "provoke", "amplify"], correct: 0, explanation: "'allay' פירושו להפיג, להרגיע (חששות או פחדים)." },
+    { id: 28, type: "sc", text: "In many ancient myths, owls are portrayed as the _______ of wisdom and foresight.", options: ["embodiment", "obstacle", "adversary", "detriment"], correct: 0, explanation: "'embodiment' פירושו התגלמות או סמל חי (התגלמות החוכמה)." },
+    { id: 29, type: "sc", text: "The editor cut several paragraphs because they were deemed _______ to the core argument.", options: ["integral", "extraneous", "pivotal", "indispensable"], correct: 1, explanation: "'extraneous' פירושו שאינו שייך, זר, לא רלוונטי לעיקר הטקסט." },
+    { id: 30, type: "sc", text: "The scientist's hypothesis was _______ by an extensive series of peer-reviewed experiments.", options: ["debunked", "corroborated", "undermined", "contradicted"], correct: 1, explanation: "'corroborated' פירושו אומת, אושש על ידי ניסויים." },
+    { id: 31, type: "sc", text: "The ancient text was so _______ that only a handful of scholars worldwide could decipher it.", options: ["esoteric", "transparent", "lucid", "accessible"], correct: 0, explanation: "'esoteric' פירושו אזוטרי, מובן ליחידי סגולה בלבד." },
+    { id: 32, type: "sc", text: "The treaty was meant to foster peace, but it ironically served as a _______ for further conflict.", options: ["catalyst", "deterrent", "remedy", "cessation"], correct: 0, explanation: "'catalyst' פירושו זרז (זרז לסכסוך נוסף)." },
+    { id: 33, type: "sc", text: "Water is an _______ requirement for the survival of all known terrestrial organisms.", options: ["arbitrary", "indispensable", "incidental", "optional"], correct: 1, explanation: "'indispensable' פירושו חיוני לחלוטין, שאי אפשר בלעדיו." },
+    { id: 34, type: "sc", text: "He was criticized for his _______ behavior, showing utter disregard for the rules.", options: ["insolent", "courteous", "deferential", "submissive"], correct: 0, explanation: "'insolent' פירושו חצוף, גס רוח ומזלזל." },
+    { id: 35, type: "sc", text: "The volcanic eruption caused _______ destruction throughout the fertile valley.", options: ["widespread", "minute", "trivial", "scant"], correct: 0, explanation: "'widespread' פירושו נרחב, כולל (הרס נרחב)." },
+    { id: 36, type: "sc", text: "The executive's decision was deemed _______, based entirely on personal whim rather than data.", options: ["rational", "arbitrary", "methodical", "systematic"], correct: 1, explanation: "'arbitrary' פירושו שרירותי (ללא היגיון או ביסוס עובדתי)." },
+    { id: 37, type: "sc", text: "Despite severe opposition, the reformer held _______ to his principles.", options: ["fast", "loose", "vague", "light"], correct: 0, explanation: "'hold fast to' הוא ביטוי שמשמעו לדבוק בחוזקה / בעקשנות בעקרונות." },
+    { id: 38, type: "sc", text: "The manager's _______ approach left little room for creative freedom among employees.", options: ["authoritarian", "lenient", "permissive", "collaborative"], correct: 0, explanation: "'authoritarian' פירושו סמכותני, רודני." },
+    { id: 39, type: "sc", text: "The novel’s protagonist is characterized by an _______ desire for wealth and power.", options: ["insatiable", "apathetic", "indifferent", "adequate"], correct: 0, explanation: "'insatiable' פירושו שאינו יודע שובע, בלתי ניתן לסיפוק." },
+    { id: 40, type: "sc", text: "The legal dispute dragged on for decades, remaining completely _______.", options: ["unresolved", "terminated", "clarified", "settled"], correct: 0, explanation: "'unresolved' פירושו לא פתור / ללא הכרעה." },
+    { id: 41, type: "sc", text: "The speaker tried to _______ her point by displaying compelling statistical charts.", options: ["underscore", "undermine", "disprove", "obfuscate"], correct: 0, explanation: "'underscore' פירושו להדגיש או להבליט (להדגיש את הטענה)." },
+    { id: 42, type: "sc", text: "Certain amphibians possess the _______ ability to regenerate lost limbs.", options: ["prodigious", "futile", "trivial", "ineffective"], correct: 0, explanation: "'prodigious' פירושו פנומנלי, עצום, מופלא." },
+    { id: 43, type: "sc", text: "The company sought to _______ itself of all liabilities prior to the impending merger.", options: ["divest", "endow", "burden", "saturate"], correct: 0, explanation: "'divest of' פירושו לפרוק מעל, להתנער מ- / להיפטר מהתחייבויות." },
+    { id: 44, type: "sc", text: "The diplomat was praised for acting with great _______ during the tense border negotiations.", options: ["tact", "recklessness", "indiscretion", "hostility"], correct: 0, explanation: "'tact' פירושו טאקט, רגישות ודיפלומטיות." },
+    { id: 45, type: "sc", text: "The ancient monument slowly succumbed to the _______ forces of wind and water erosion.", options: ["inexorable", "intermittent", "yielding", "preventable"], correct: 0, explanation: "'inexorable' פירושו בלתי נמנע, בלתי ניתן לעצירה." },
+
+    // 46-75: Restatements
+    { id: 46, type: "rest", text: "Although penguins are classified as birds, they are completely incapable of flight.", options: [
+      "Penguins cannot fly despite being birds.",
+      "Penguins fly only when they are classified as birds.",
+      "Because penguins are birds, they have the ability to fly.",
+      "Penguins avoid flying even though they are capable of it."
+    ], correct: 0, explanation: "משפט המקור מציין שלמרות שהם עופות, פינגווינים אינם מסוגלים לעוף. תשובה 1 מביעה בדיוק את הניגוד הזה." },
+    { id: 47, type: "rest", text: "The city council decided to postpone the vote until all members were present.", options: [
+      "The vote occurred before all council members arrived.",
+      "The council delayed voting until every member was in attendance.",
+      "The vote was cancelled because several members refused to attend.",
+      "All council members voted to delay their future meetings."
+    ], correct: 1, explanation: "'postpone' = 'delayed', 'all members were present' = 'every member was in attendance'." },
+    { id: 48, type: "rest", text: "No sooner had the concert ended than the rain started pouring down.", options: [
+      "The rain began immediately after the concert finished.",
+      "The concert was stopped prematurely because of the pouring rain.",
+      "It rained heavily throughout the entire concert performance.",
+      "The concert began just as the heavy rain stopped."
+    ], correct: 0, explanation: "המבנה 'No sooner... than' מציין שפעולה אחת קרתה מיד לאחר השנייה (הגשם החל מיד בתום ההופעה)." },
+    { id: 49, type: "rest", text: "Had the pilot not noticed the mechanical failure in time, the plane would have crashed.", options: [
+      "The plane crashed because the pilot failed to detect the problem.",
+      "The pilot's timely detection of the fault prevented a plane crash.",
+      "The mechanical malfunction went unnoticed until the plane safely landed.",
+      "The plane avoided a crash despite the pilot ignoring the failure."
+    ], correct: 1, explanation: "זהו משפט תנאי שלישי: אלמלא הטייס הבחין בתקלה בזמן, המטוס היה מתרסק. כלומר, הזיהוי בזמן מנע את ההתרסקות." },
+    { id: 50, type: "rest", text: "Contrary to popular belief, bats are not blind and often rely on their eyesight.", options: [
+      "Many people correctly assume that bats rely solely on their eyes.",
+      "Bats are totally blind, as most people commonly believe.",
+      "Most people mistakenly think bats cannot see, but they actually use vision.",
+      "Bats prefer using their vision rather than relying on echolocation."
+    ], correct: 2, explanation: "'Contrary to popular belief' מציין תפיסה מוטעית רווחת. עטלפים אינם עיוורים ואף משתמשים בראייתם." },
+    { id: 51, type: "rest", text: "The manager attributed the team’s success to their relentless work ethic.", options: [
+      "The manager believed the team succeeded because of their tireless dedication.",
+      "The team worked relentlessly despite the manager predicting their failure.",
+      "The manager took full credit for the success achieved by the hard-working team.",
+      "The team's failure was caused by their lack of a relentless work ethic."
+    ], correct: 0, explanation: "'attributed to' = ייחס את... ל- (הצלחת הצוות נבעה ממוסר העבודה והמסירות הבלתי נלאית שלהם)." },
+    { id: 52, type: "rest", text: "Rarely does a debut novel receive such widespread critical acclaim.", options: [
+      "Debut novels frequently receive glowing reviews from literature critics.",
+      "It is unusual for a first novel to earn such extensive praise from critics.",
+      "Critics usually criticize first novels more harshly than subsequent works.",
+      "The author's first novel was widely ignored by literary reviewers."
+    ], correct: 1, explanation: "'Rarely' מציין מאורע נדיר/חריג ('It is unusual'). רומן ביכורים זוכה לעיתים רחוקות לשבחים כה נרחבים." },
+    { id: 53, type: "rest", text: "Only by cutting expenditures drastically will the company be able to avoid bankruptcy.", options: [
+      "The company went bankrupt despite having reduced its overall spending.",
+      "Bankruptcy can only be averted if the firm significantly reduces its costs.",
+      "Cutting expenditures will inevitably lead the enterprise into bankruptcy.",
+      "The company decided to declare bankruptcy rather than cut spending."
+    ], correct: 1, explanation: "'Only by... will' מציג תנאי בלעדי הכרחי: הדרך היחידה למנוע פשיטת רגל היא קיצוץ דרסטי בהוצאות." },
+    { id: 54, type: "rest", text: "So complex was the mathematician's theorem that few colleagues fully grasped it.", options: [
+      "Many mathematicians easily understood the intricacies of the theorem.",
+      "Because the theorem was extremely intricate, hardly any colleagues comprehended it.",
+      "The mathematician refused to explain the theorem to his colleagues.",
+      "The theorem was simplified so that colleagues could understand it."
+    ], correct: 1, explanation: "'grasped' = 'comprehended' (הבינו). המשפט מציג תוצאה של מורכבות קיצונית שגרמה לכך שכמעט איש לא הבין." },
+    { id: 55, type: "rest", text: "In light of recent findings, previous theories about dinosaur extinction must be reevaluated.", options: [
+      "Recent discoveries confirm that earlier theories about dinosaurs were completely accurate.",
+      "New evidence necessitates a reconsideration of prior ideas regarding the demise of dinosaurs.",
+      "Scientists have abandoned all research regarding how dinosaurs became extinct.",
+      "Previous dinosaur theories were formed without examining any fossil evidence."
+    ], correct: 1, explanation: "'In light of recent findings' = בעקבות ממצאים חדשים, 'reevaluated' = דורשות הערכה ובחינה מחדש." },
+    { id: 56, type: "rest", text: "The museum will grant free admission provided that visitors book their tickets online in advance.", options: [
+      "Visitors can enter the museum at no cost if they reserve their tickets ahead of time on the internet.",
+      "Online tickets are expensive, whereas tickets purchased at the museum gate are free.",
+      "The museum no longer charges visitors who purchase tickets on the day of their visit.",
+      "Booking tickets online does not guarantee free entrance to the museum."
+    ], correct: 0, explanation: "'provided that' = בתנאי ש... (כניסה חינם מותנית בהזמנה מראש באינטרנט)." },
+    { id: 57, type: "rest", text: "She was reluctant to accept the promotion because of the extensive travel it entailed.", options: [
+      "She eagerly accepted the new role despite the frequent travel required.",
+      "Her hesitation to take the job promotion was due to the required travel involved.",
+      "She refused to travel, which ultimately cost her the promised job promotion.",
+      "The promotion required no travel, which made her eager to accept it."
+    ], correct: 1, explanation: "'reluctant' = מהססת / חסרת רצון, 'entailed' = כרוך ב- (הנסיעות הרבות הכרוכות בתפקיד גרמו לה להסס)." },
+    { id: 58, type: "rest", text: "Not until the late 19th century did scientists begin to comprehend the germ theory of disease.", options: [
+      "The germ theory of disease was fully understood well before the 19th century.",
+      "Scientists only started to understand that germs cause disease toward the end of the 1800s.",
+      "By the late 19th century, scientists had completely eradicated all germ-related diseases.",
+      "The germ theory of disease was rejected by scientists throughout the 19th century."
+    ], correct: 1, explanation: "'Not until...' מציין שרק בסוף המאה ה-19 החלו המדענים להבין את תיאוריית החיידקים ומחלות." },
+    { id: 59, type: "rest", text: "The artist’s work was praised for its originality, whereas his technical skill was questioned.", options: [
+      "Critics admired the artist's innovation but expressed doubts about his technique.",
+      "The artist possessed flawless technique, but his artwork lacked any true creativity.",
+      "Both the originality and the technique of the artist were heavily condemned.",
+      "The artist was criticized primarily for copying the original styles of other painters."
+    ], correct: 0, explanation: "המקור משבח את המקוריות (originality / innovation) אך מטיל ספק במיומנות הטכנית." },
+    { id: 60, type: "rest", text: "Had it not been for the bystander’s swift intervention, the child would have drowned.", options: [
+      "The child drowned because the bystander hesitated to jump into the water.",
+      "A passerby's quick action saved the young child from drowning.",
+      "The bystander intervened too late to rescue the drowning child.",
+      "The child was able to swim ashore before any bystander noticed."
+    ], correct: 1, explanation: "'swift intervention' = התערבות מהירה של עוברי אורח מנעה את טביעת הילד." },
+    { id: 61, type: "rest", text: "The new legislation superseded all existing regional traffic regulations.", options: [
+      "The new law replaced all previous local traffic rules.",
+      "The new traffic rules were rejected by regional authorities.",
+      "Local regulations continued to take precedence over the new legislation.",
+      "The new law applied only to areas lacking existing traffic regulations."
+    ], correct: 0, explanation: "'superseded' פירושו החליף / בא במקום החוקים הקודמים." },
+    { id: 62, type: "rest", text: "Much as she admired his intellect, she found his condescending attitude intolerable.", options: [
+      "Even though she respected his intelligence, she could not stand his patronizing manner.",
+      "She disliked his intelligence because it made him act exceedingly humble.",
+      "His brilliant intellect completely excused his arrogant behavior in her eyes.",
+      "She admired neither his intellectual capabilities nor his polite behavior."
+    ], correct: 0, explanation: "'Much as...' = על אף ש... / 'condescending' = מתנשא, פטרוני / 'intolerable' = בלתי נסבל." },
+    { id: 63, type: "rest", text: "It is widely acknowledged that regular exercise confers substantial cardiovascular benefits.", options: [
+      "People generally agree that routine physical activity is very good for the heart.",
+      "Few experts believe that consistent exercise has any real impact on heart health.",
+      "The cardiovascular advantages of physical workouts remain highly controversial.",
+      "Regular exercise is known to cause severe stress on the cardiovascular system."
+    ], correct: 0, explanation: "'widely acknowledged' = מוסכם ומקובל, 'cardiovascular benefits' = יתרונות למערכת הלב וכלי הדם." },
+    { id: 64, type: "rest", text: "The company's initial reluctance to embrace digital technology proved detrimental to its market share.", options: [
+      "Adopting digital technology early on helped the firm dominate the market.",
+      "The firm's hesitation to adopt digital methods damaged its standing in the market.",
+      "The market collapsed because the enterprise refused to use traditional technology.",
+      "The company's swift transition to digital platforms harmed its overall profitability."
+    ], correct: 1, explanation: "'reluctance' = היסוס, 'detrimental' = מזיק / פוגעני בנתח השוק של החברה." },
+    { id: 65, type: "rest", text: "So immense was the emperor's wealth that he could finance entire military campaigns single-handedly.", options: [
+      "The emperor was so extraordinarily rich that he could fund entire wars by himself.",
+      "Because of continuous wars, the emperor rapidly depleted his vast treasury.",
+      "The emperor required massive loans from allies to finance his military campaigns.",
+      "The military conquered new lands without relying on the emperor's fortune."
+    ], correct: 0, explanation: "'single-handedly' = לבדו, ללא עזרה. עושרו האדיר אפשר לו לממן מסעות מלחמה בכוחות עצמו." },
+    { id: 66, type: "rest", text: "Far from being obsolete, vinyl records have experienced a remarkable resurgence in sales.", options: [
+      "Vinyl records have become completely outdated and are no longer manufactured.",
+      "Rather than dying out, vinyl records have enjoyed a significant revival in popularity.",
+      "The decline in vinyl record sales has accelerated over the past few years.",
+      "Modern digital audio formats have permanently replaced vinyl records."
+    ], correct: 1, explanation: "'Far from being obsolete' = רחוק מלהיות מיושן, 'resurgence' = תחייה מחודשת ועלייה במכירות." },
+    { id: 67, type: "rest", text: "Under no circumstances should confidential patient records be disclosed without explicit consent.", options: [
+      "Private patient files must never be shared unless clear permission is given.",
+      "Patient records may be made public whenever medical staff deem it necessary.",
+      "Written consent is rarely required when sharing sensitive medical histories.",
+      "Confidential medical records should always remain hidden even from patients themselves."
+    ], correct: 0, explanation: "'Under no circumstances... without explicit consent' = אסור לחלוטין ללא הסכמה מפורשת." },
+    { id: 68, type: "rest", text: "The prime minister’s ambiguous statements did nothing to clarify his stance on the proposed reform.", options: [
+      "The prime minister clearly explained his position regarding the new reform.",
+      "The leader's vague remarks failed to make his position on the reform any clearer.",
+      "The public fully supported the prime minister's transparent reform proposals.",
+      "The reform was cancelled due to the prime minister's uncompromising opposition."
+    ], correct: 1, explanation: "'ambiguous statements' = הצהרות מעורפלות ורב-משמעיות שלא הבהירו את עמדתו." },
+    { id: 69, type: "rest", text: "He owes his swift recovery from the illness to a pioneering treatment regimen.", options: [
+      "His rapid healing was the direct result of an innovative medical therapy.",
+      "Traditional medicine cured him much faster than the experimental therapy.",
+      "He recovered slowly despite undergoing an innovative medical treatment.",
+      "The pioneering treatment failed to cure his severe chronic condition."
+    ], correct: 0, explanation: "'owes his swift recovery to' = חב את החלמתו המהירה לטיפול פורץ דרך (innovative therapy)." },
+    { id: 70, type: "rest", text: "No other desert in the world receives less annual precipitation than the Atacama Desert.", options: [
+      "The Atacama Desert is the driest desert on Earth in terms of yearly rainfall.",
+      "Several deserts experience significantly less rainfall than the Atacama.",
+      "The Atacama Desert receives an unusually large amount of annual rain.",
+      "Precipitation levels in the Atacama are roughly equal to those of other deserts."
+    ], correct: 0, explanation: "המשפט קובע שאף מדבר לא מקבל פחות משקעים ממדבר אטקמה – כלומר הוא המדבר היבש ביותר בעולם." },
+    { id: 71, type: "rest", text: "The board members vetoed the merger proposal, citing unforeseen financial risks.", options: [
+      "The board rejected the merger because of unexpected monetary dangers.",
+      "The merger was approved despite the board discovering severe economic hazards.",
+      "Financial risks forced the board to delay their decision regarding the merger.",
+      "The board accepted the proposed merger to eliminate unforeseen financial losses."
+    ], correct: 0, explanation: "'vetoed' = הטילו וטו / דחו, 'unforeseen financial risks' = סיכונים כלכליים בלתי צפויים." },
+    { id: 72, type: "rest", text: "Had the warning sirens sounded earlier, fewer casualties would have occurred.", options: [
+      "The early warning sirens successfully prevented any loss of human life.",
+      "More people were injured because the sirens went off too early.",
+      "Sounding the alarm sooner would have reduced the number of victims.",
+      "The sirens malfunctioned and never sounded throughout the disaster."
+    ], correct: 2, explanation: "תנאי שלישי: אילו האזעקות היו פועלות מוקדם יותר, מספר הנפגעים היה קטן יותר." },
+    { id: 73, type: "rest", text: "Her exceptional command of four languages rendered her an invaluable asset to the diplomatic corps.", options: [
+      "Because she spoke four languages fluently, she was extremely useful to the diplomats.",
+      "Her inability to speak multiple languages prevented her from joining foreign diplomacy.",
+      "She struggled in diplomacy despite having learned four foreign languages.",
+      "The diplomatic team required her to learn four new languages after hiring her."
+    ], correct: 0, explanation: "'exceptional command' = שליטה יוצאת דופן, 'invaluable asset' = נכס שלא יסולא בפז." },
+    { id: 74, type: "rest", text: "The professor dismissed the student's hypothesis as utterly devoid of empirical merit.", options: [
+      "The professor praised the hypothesis for its rigorous scientific evidence.",
+      "The professor rejected the idea, considering it completely lacking in factual support.",
+      "The student proved that his empirical data contradicted the professor's theories.",
+      "The hypothesis was accepted only after the student provided additional test results."
+    ], correct: 1, explanation: "'devoid of empirical merit' = נטול כל ביסוס עובדתי/אמפירי, ולכן הפרופסור ביטל ודחה אותו." },
+    { id: 75, type: "rest", text: "Scarcely had the treaty been signed when border skirmishes erupted once again.", options: [
+      "Fighting on the border resumed almost immediately after the agreement was concluded.",
+      "The treaty successfully brought a permanent end to all border confrontations.",
+      "Border clashes stopped completely while the leaders were drafting the treaty.",
+      "The signing of the peace treaty was cancelled due to continuous border warfare."
+    ], correct: 0, explanation: "'Scarcely had... when' מציין שהתקריות והקרבות פרצו כמעט מיד לאחר חתימת ההסכם." },
+
+    // 76-100: Reading Comprehension (5 Passages x 5 Questions)
+    // Passage 1: Bioluminescence (76-80)
+    { id: 76, type: "rc", passage: "p1", text: "According to the first paragraph, bioluminescence is most commonly found in -", options: ["freshwater rivers and streams", "the marine realm and ocean depths", "temperate forest canopies", "arid desert environments"], correct: 1, explanation: "הפסקה מציינת במפורש: 'is a widespread phenomenon in the marine realm. While primarily observed in deep-sea creatures...'." },
+    { id: 77, type: "rc", passage: "p1", text: "What are the two primary biochemical components needed to generate bioluminescence?", options: ["Chlorophyll and sunlight", "Luciferin and luciferase", "Oxygen and hemoglobin", "Cortisol and melanin"], correct: 1, explanation: "בטקסט נאמר: 'involves two vital components: a light-emitting pigment called luciferin and an enzyme known as luciferase'." },
+    { id: 78, type: "rc", passage: "p1", text: "The light produced by bioluminescent organisms is notable because it -", options: ["generates immense amounts of heat", "produces virtually no heat", "requires continuous direct sunlight", "functions only in high temperatures"], correct: 1, explanation: "בטקסט מצוין שהתהליך מייצר אור ביעילות יוצאת דופן ללא חום כמעט: 'producing virtually no heat'." },
+    { id: 79, type: "rc", passage: "p1", text: "Which of the following is NOT mentioned as an ecological purpose of bioluminescence?", options: ["Luring potential prey", "Camouflage through counterillumination", "Navigating long-distance migration routes", "Deterring dangerous predators"], correct: 2, explanation: "בטקסט מוזכרים הרתעת טורפים, הסוואה ומשיכת טרף, אך לא ניווט בצירי נדידה." },
+    { id: 80, type: "rc", passage: "p1", text: "In the final sentence, the word 'harnessing' is closest in meaning to -", options: ["destroying", "utilizing", "suppressing", "ignoring"], correct: 1, explanation: "'harnessing' פירושו רתימה או ניצול לצורך מסוים (utilizing)." },
+
+    // Passage 2: Urban Green Spaces (81-85)
+    { id: 81, type: "rc", passage: "p2", text: "The primary purpose of the passage is to discuss -", options: ["the architectural history of urban public parks", "the positive cognitive and mental impacts of city green spaces", "the chemical properties of stress hormones like cortisol", "the economic costs of municipal landscape design"], correct: 1, explanation: "המאמר דן בהשפעות החיוביות של שטחים ירוקים עירוניים על הפחתת סטרס ובריאות קוגניטיבית." },
+    { id: 82, type: "rc", passage: "p2", text: "According to the passage, spending time in green environments leads to -", options: ["a sharp increase in cortisol production", "a decrease in physiological stress markers", "greater mental exhaustion from natural stimuli", "a complete loss of involuntary attention"], correct: 1, explanation: "מחקרים מראים חשיפה לשטחים ירוקים מקושרת לירידה ברמות הקורטיזול (diminished levels of cortisol)." },
+    { id: 83, type: "rc", passage: "p2", text: "According to 'Attention Restoration Theory', natural settings -", options: ["overwhelm the brain with aggressive stimuli", "allow directed attention capacity to recover", "prevent humans from focusing on complex tasks", "accelerate cognitive fatigue and anxiety"], correct: 1, explanation: "התיאוריה טוענת שהטבע מפעיל קשב לא-רצוני ובכך מאפשר למאגרי הקשב הממוקד להתמלא מחדש (replenish)." },
+    { id: 84, type: "rc", passage: "p2", text: "Dense, concrete urban areas are described as environments that -", options: ["cure chronic anxiety in city dwellers", "bombard individuals with continuous stimuli", "lack any form of physical infrastructure", "require minimal cognitive processing"], correct: 1, explanation: "הטקסט מציין שסביבות עירוניות צפופות מפגיזות את האדם בגירויים בלתי פוסקים המובילים לעייפות מנטלית." },
+    { id: 85, type: "rc", passage: "p2", text: "The term 'biophilic design' in the final sentence refers to infrastructure that -", options: ["excludes all vegetation to reduce maintenance", "incorporates natural elements into urban planning", "focuses exclusively on industrial manufacturing", "replaces parks with high-density roads"], correct: 1, explanation: "'biophilic design' מתייחס לשילוב עקרונות ומרכיבים מן הטבע בתכנון העירוני לרווחת התושבים." },
+
+    // Passage 3: Medieval Cathedrals (86-90)
+    { id: 86, type: "rc", passage: "p3", text: "Compared to Gothic cathedrals, Romanesque structures were characterized by -", options: ["soaring ceilings and massive glass facades", "heavy masonry walls and small windows", "pointed arches and external buttresses", "lightweight frameworks made of steel"], correct: 1, explanation: "המבנים הרומנסקיים התאפיינו בקירות עבים וכבדים, קשתות מעוגלות וחלונות קטנים (modest window apertures)." },
+    { id: 87, type: "rc", passage: "p3", text: "Which of the following was NOT an engineering innovation of Gothic architecture?", options: ["The pointed arch", "The rounded arch", "The ribbed vault", "The flying buttress"], correct: 1, explanation: "הקשת המעוגלת (rounded arch) הייתה מאפיין רומנסקי, ואילו הגותיקה הציגה קשתות מחודדות (pointed arches)." },
+    { id: 88, type: "rc", passage: "p3", text: "The primary structural function of the flying buttress was to -", options: ["provide interior decoration for high altars", "transfer the lateral weight of roofs onto outside piers", "prevent rainwater from damaging stained-glass windows", "seal the fortress-like walls against enemy attacks"], correct: 1, explanation: "התמיכות החיצוניות (flying buttresses) ניתבו את הלחץ והמשקל הצדדי של הקמרונות אל עמודים חיצוניים." },
+    { id: 89, type: "rc", passage: "p3", text: "Relieving interior walls from bearing heavy loads allowed architects to -", options: ["install vast, colorful stained-glass windows", "eliminate roofs entirely from church design", "build smaller, darker sanctuaries for prayer", "construct cathedrals using wood instead of stone"], correct: 0, explanation: "השחרור מנשיאת המשקל אפשר פתיחת קירות והתקנת חלונות ויטראז' ענקיים שהכניסו אור רב." },
+    { id: 90, type: "rc", passage: "p3", text: "In line 11, the word 'liberated' is closest in meaning to -", options: ["freed", "destroyed", "enclosed", "burdened"], correct: 0, explanation: "'liberated' פירושו שחרר (freed)." },
+
+    // Passage 4: Hydrothermal Vents (91-95)
+    { id: 91, type: "rc", passage: "p4", text: "Prior to 1977, the prevailing scientific belief was that -", options: ["all terrestrial life originated from volcanic craters", "all life on Earth fundamentally relied on photosynthesis", "hydrothermal vents covered the entire ocean floor", "deep-sea ecosystems were more diverse than rainforests"], correct: 1, explanation: "לפני 1977 האמינו שכל החיים בעולם תלויים באנרגיית השמש ובפוטוסינתזה בלבד." },
+    { id: 92, type: "rc", passage: "p4", text: "How do chemotrophic bacteria at hydrothermal vents produce organic matter?", options: ["By capturing minimal amounts of moonlight", "By oxidizing hydrogen sulfide dissolved in vent fluids", "By absorbing heat directly through chlorophyll", "By consuming microscopic deep-sea crustaceans"], correct: 1, explanation: "החיידקים הכימוטרופיים מייצרים חומר אורגני באמצעות חמצון של מימן גופרתי (oxidizing hydrogen sulfide)." },
+    { id: 93, type: "rc", passage: "p4", text: "The environmental conditions surrounding hydrothermal vents are described as -", options: ["warm, shallow, and rich in sunlight", "pitch black, freezing, and under immense pressure", "tropical, calm, and with low mineral density", "brightly illuminated by volcanic lava flows"], correct: 1, explanation: "התנאים בקרקעית: אלפי מטרים בעומק, חושך מוחלט, לחץ מחיצה עצום ומים קפואים מסביב." },
+    { id: 94, type: "rc", passage: "p4", text: "According to the text, the giant tube worms (Riftia pachyptila) are unusual because they -", options: ["lack an internal digestive tract", "rely on photosynthesis for energy", "migrate to shallow coral reefs to breed", "hunt large predatory crabs and octopuses"], correct: 0, explanation: "בטקסט נכתב במפורש: 'two-meter-long tube worms lacking digestive tracts'." },
+    { id: 95, type: "rc", passage: "p4", text: "The discovery of vent ecosystems was revolutionary primarily because it proved that -", options: ["ocean water contains no dissolved chemical minerals", "complex multicellular life can thrive entirely without sunlight", "photosynthesis occurs much faster at deep-sea pressures", "tube worms are the oldest living organisms on Earth"], correct: 1, explanation: "התגלית הוכיחה שחיים מורכבים יכולים להתפתח ולשגשג ללא תלות באור השמש." },
+
+    // Passage 5: Microplastics (96-100)
+    { id: 96, type: "rc", passage: "p5", text: "By definition, microplastics are synthetic particles that measure -", options: ["less than five millimeters in diameter", "more than ten centimeters in length", "exactly one meter across", "between five and fifteen inches"], correct: 0, explanation: "ההגדרה בפסקה הראשונה: 'particles measuring less than five millimeters in diameter'." },
+    { id: 97, type: "rc", passage: "p5", text: "What distinguishes primary microplastics from secondary microplastics?", options: ["Primary ones are biodegradable, while secondary ones are toxic", "Primary ones are made intentionally small, while secondary ones result from debris breakdown", "Primary ones exist only in soil, while secondary ones float in oceans", "Primary ones come from food, while secondary ones come from medicine"], correct: 1, explanation: "חלקיקים ראשוניים מיוצרים קטנים בכוונה (קוסמטיקה/תעשייה), ואילו שניוניים נוצרים מבלייה והתפרקות של פסולת גדולה." },
+    { id: 98, type: "rc", passage: "p5", text: "Why do aquatic animals frequently ingest microplastics?", options: ["They use the plastic to construct protective nests", "They mistake the synthetic fragments for natural food", "Microplastics emit an attractive scent that lures fish", "The plastics supply vital nutrients needed for growth"], correct: 1, explanation: "בטקסט נאמר: 'Aquatic organisms frequently mistake these synthetic fragments for food'." },
+    { id: 99, type: "rc", passage: "p5", text: "The term 'biomagnification' in the passage refers to -", options: ["the rapid reduction of plastic size in saltwater", "the increasing concentration of toxic chemicals up the food chain", "the ability of marine animals to digest synthetic polymers", "the manufacturing process of microscopic plastics"], correct: 1, explanation: "ביומגניפיקציה היא תהליך שבו ריכוז הרעלים הולך וגדל ככל שעולים במעלה שרשרת המזון עד לאדם." },
+    { id: 100, type: "rc", passage: "p5", text: "The passage suggests that microplastic pollution ultimately -", options: ["remains restricted only to uninhabited polar regions", "disappears harmlessly within several weeks", "poses potential health risks to humans through the food chain", "improves the physical resilience of marine organisms"], correct: 2, explanation: "המשפט האחרון מציין שהרעלים הללו מצטברים בשרשרת המזון ומגיעים לבסוף לאספקת המזון של בני האדם." }
+  ];
+
+  // State
+  let currentQuestionIndex = 0;
+  let userAnswers = new Array(100).fill(null);
+  let flaggedQuestions = new Array(100).fill(false);
+  let timerInterval = null;
+  let secondsElapsed = 0;
+  let quizMode = 'exam'; // 'exam' or 'practice'
+  let isReviewMode = false;
+
+  function startQuiz(mode) {
+    quizMode = mode;
+    document.getElementById('welcome-screen').classList.add('hidden');
+    document.getElementById('quiz-screen').classList.remove('hidden');
+
+    initNavGrid();
+    loadQuestion(0);
+
+    if (timerInterval) clearInterval(timerInterval);
+    secondsElapsed = 0;
+    timerInterval = setInterval(updateTimer, 1000);
+  }
+
+  function updateTimer() {
+    secondsElapsed++;
+    const mins = Math.floor(secondsElapsed / 60);
+    const secs = secondsElapsed % 60;
+    document.getElementById('timer-display').innerText =
+      `⏱️ ${mins < 10 ? '0' : ''}${mins}:${secs < 10 ? '0' : ''}${secs}`;
+  }
+
+  function initNavGrid() {
+    const grid = document.getElementById('q-nav-grid');
+    grid.innerHTML = '';
+    for (let i = 0; i < 100; i++) {
+      const btn = document.createElement('button');
+      btn.id = `nav-btn-${i}`;
+      btn.innerText = i + 1;
+      btn.className = "py-1 rounded font-bold transition bg-slate-200 text-slate-700 hover:bg-slate-300";
+      btn.onclick = () => jumpToQuestion(i);
+      grid.appendChild(btn);
+    }
+  }
+
+  function loadQuestion(index) {
+    currentQuestionIndex = index;
+    const q = questions[index];
+
+    // Update Header stats
+    document.getElementById('current-q-num').innerText = index + 1;
+    document.getElementById('progress-percent').innerText = `${index + 1}%`;
+    document.getElementById('progress-bar').style.width = `${index + 1}%`;
+
+    // Update Section title
+    const sectionElem = document.getElementById('section-title');
+    if (q.type === 'sc') sectionElem.innerText = "חלק 1: השלמת משפטים (Sentence Completion)";
+    else if (q.type === 'rest') sectionElem.innerText = "חלק 2: ניסוח מחדש (Restatement)";
+    else sectionElem.innerText = "חלק 3: הבנת הנקרא (Reading Comprehension)";
+
+    // Handle Passage Display
+    const passageContainer = document.getElementById('passage-container');
+    if (q.passage && passages[q.passage]) {
+      passageContainer.classList.remove('hidden');
+      document.getElementById('passage-title').innerText = passages[q.passage].title;
+      document.getElementById('passage-body').innerText = passages[q.passage].text;
+    } else {
+      passageContainer.classList.add('hidden');
+    }
+
+    // Question Title & Text
+    document.getElementById('q-category').innerText = `שאלה ${index + 1} מתוך 100 (${q.type === 'sc' ? 'Sentence Completion' : q.type === 'rest' ? 'Restatement' : 'Reading Comprehension'})`;
+    document.getElementById('q-text').innerText = q.text;
+
+    // Options Rendering
+    const optionsContainer = document.getElementById('options-container');
+    optionsContainer.innerHTML = '';
+
+    q.options.forEach((optText, optIdx) => {
+      const btn = document.createElement('button');
+      btn.className = getOptionButtonClasses(index, optIdx);
+      const row = document.createElement('div');
+      row.className = 'flex items-center gap-3';
+      const num = document.createElement('span');
+      num.className = 'w-6 h-6 rounded-full border border-current flex items-center justify-center text-xs font-bold shrink-0';
+      num.innerText = optIdx + 1;
+      const label = document.createElement('span');
+      label.className = 'text-base';
+      label.innerText = optText;
+      row.appendChild(num);
+      row.appendChild(label);
+      btn.appendChild(row);
+      btn.onclick = () => selectOption(optIdx);
+      optionsContainer.appendChild(btn);
+    });
+
+    // Practice mode feedback handling
+    const feedbackBox = document.getElementById('practice-feedback');
+    if (quizMode === 'practice' && userAnswers[index] !== null) {
+      feedbackBox.classList.remove('hidden');
+      const isRight = userAnswers[index] === q.correct;
+      feedbackBox.className = `mt-6 p-4 rounded-xl border text-right ${isRight ? 'bg-emerald-50 border-emerald-300 text-emerald-900' : 'bg-rose-50 border-rose-300 text-rose-900'}`;
+      document.getElementById('practice-feedback-title').innerText = isRight ? "✅ תשובה נכונה!" : "❌ תשובה לא נכונה";
+      document.getElementById('practice-feedback-rationale').innerText = q.explanation;
+    } else {
+      feedbackBox.classList.add('hidden');
+    }
+
+    // Prev/Next/Finish button states
+    document.getElementById('prev-btn').disabled = (index === 0);
+    const nextBtn = document.getElementById('next-btn');
+    if (index === 99) {
+      nextBtn.innerText = "🏁 סיים והצג ציון";
+      nextBtn.className = "px-6 py-2.5 bg-emerald-600 text-white font-bold rounded-xl hover:bg-emerald-700 shadow-md transition";
+    } else {
+      nextBtn.innerText = "הבא ➡️";
+      nextBtn.className = "px-6 py-2.5 bg-indigo-600 text-white font-bold rounded-xl hover:bg-indigo-700 shadow-md transition";
+    }
+
+    // Flag button style
+    const flagBtn = document.getElementById('flag-btn');
+    if (flaggedQuestions[index]) {
+      flagBtn.className = "px-3.5 py-2.5 rounded-xl border border-amber-400 bg-amber-100 text-amber-800 font-bold transition text-sm";
+      flagBtn.innerHTML = "🚩 מסומן לבדיקה";
+    } else {
+      flagBtn.className = "px-3.5 py-2.5 rounded-xl border border-slate-200 text-slate-500 hover:text-amber-600 hover:bg-amber-50 transition text-sm";
+      flagBtn.innerHTML = "🏳️ סמן לבדיקה";
+    }
+
+    updateNavGridButton(index);
+  }
+
+  function getOptionButtonClasses(qIdx, optIdx) {
+    const isSelected = (userAnswers[qIdx] === optIdx);
+    const baseClass = "w-full text-left p-4 rounded-xl border font-medium transition flex justify-between items-center ";
+
+    if (quizMode === 'practice' && userAnswers[qIdx] !== null) {
+      const isCorrect = (optIdx === questions[qIdx].correct);
+      if (isCorrect) {
+        return baseClass + "bg-emerald-100 border-emerald-500 text-emerald-950 font-bold";
+      }
+      if (isSelected && !isCorrect) {
+        return baseClass + "bg-rose-100 border-rose-500 text-rose-950";
+      }
+    }
+
+    if (isSelected) {
+      return baseClass + "bg-indigo-50 border-indigo-600 text-indigo-900 shadow-sm";
+    }
+    return baseClass + "bg-white border-slate-200 text-slate-800 hover:bg-slate-50";
+  }
+
+  function selectOption(optIdx) {
+    userAnswers[currentQuestionIndex] = optIdx;
+    loadQuestion(currentQuestionIndex);
+  }
+
+  function toggleFlag() {
+    flaggedQuestions[currentQuestionIndex] = !flaggedQuestions[currentQuestionIndex];
+    loadQuestion(currentQuestionIndex);
+  }
+
+  function nextQuestion() {
+    if (currentQuestionIndex < 99) {
+      loadQuestion(currentQuestionIndex + 1);
+    } else {
+      finishQuiz();
+    }
+  }
+
+  function prevQuestion() {
+    if (currentQuestionIndex > 0) {
+      loadQuestion(currentQuestionIndex - 1);
+    }
+  }
+
+  function jumpToQuestion(idx) {
+    loadQuestion(idx);
+  }
+
+  function updateNavGridButton(idx) {
+    for (let i = 0; i < 100; i++) {
+      const btn = document.getElementById(`nav-btn-${i}`);
+      if (!btn) continue;
+
+      let cls = "py-1 rounded font-bold transition ";
+      if (i === currentQuestionIndex) {
+        cls += "ring-2 ring-indigo-600 ring-offset-1 ";
+      }
+
+      if (flaggedQuestions[i]) {
+        cls += "bg-amber-400 text-amber-950 hover:bg-amber-500";
+      } else if (userAnswers[i] !== null) {
+        cls += "bg-indigo-600 text-white hover:bg-indigo-700";
+      } else {
+        cls += "bg-slate-200 text-slate-700 hover:bg-slate-300";
+      }
+      btn.className = cls;
+    }
+  }
+
+  function finishQuiz() {
+    if (timerInterval) clearInterval(timerInterval);
+
+    // Calculations
+    let correctCount = 0;
+    let unansweredCount = 0;
+
+    questions.forEach((q, idx) => {
+      if (userAnswers[idx] === null) {
+        unansweredCount++;
+      } else if (userAnswers[idx] === q.correct) {
+        correctCount++;
+      }
+    });
+
+    // AMIRAM Score formula (50 to 150)
+    // Base score 50 + (correctCount * 1.0) with slight curved normalization
+    let calculatedScore = Math.round(50 + (correctCount * 1.0));
+    if (calculatedScore > 150) calculatedScore = 150;
+    if (calculatedScore < 50) calculatedScore = 50;
+
+    // Determine Academic Level
+    let levelTitle = "";
+    let levelDesc = "";
+
+    if (calculatedScore >= 134) {
+      levelTitle = "🌟 פטור מלא (Exemption)";
+      levelDesc = "מזל טוב! השגת ציון המקנה פטור מלא מכל קורסי האנגלית במוסדות להשכלה גבוהה.";
+    } else if (calculatedScore >= 120) {
+      levelTitle = "מתקדמים ב' (Advanced B)";
+      levelDesc = "תוצאה מצוינת! נדרש קורס אחד בלבד באקדמיה (מתקדמים ב') לצורך קבלת הפטור המלא.";
+    } else if (calculatedScore >= 100) {
+      levelTitle = "מתקדמים א' (Advanced A)";
+      levelDesc = "רמה טובה. תידרש/י לשני קורסי אנגלית באקדמיה (מתקדמים א' ולאחריו מתקדמים ב').";
+    } else if (calculatedScore >= 85) {
+      levelTitle = "בסיסי (Basic)";
+      levelDesc = "רמת בסיסי באקדמיה (3 קורסים: בסיסי, מתקדמים א', מתקדמים ב'). מומלץ לחזק אוצר מילים.";
+    } else {
+      levelTitle = "טרום בסיסי (Pre-Basic)";
+      levelDesc = "נדרש חיזוק משמעותי של יסודות הדקדוק ואוצר המילים כדי לעלות לרמות הפטור האקדמיות.";
+    }
+
+    // Fill in results
+    document.getElementById('score-val').innerText = calculatedScore;
+    document.getElementById('academic-level').innerText = levelTitle;
+    document.getElementById('academic-desc').innerText = levelDesc;
+    document.getElementById('stat-correct').innerText = `${correctCount}/100`;
+    document.getElementById('stat-percent').innerText = `${Math.round((correctCount / 100) * 100)}%`;
+
+    const mins = Math.floor(secondsElapsed / 60);
+    const secs = secondsElapsed % 60;
+    document.getElementById('stat-time').innerText = `${mins}:${secs < 10 ? '0' : ''}${secs}`;
+    document.getElementById('stat-unanswered').innerText = unansweredCount;
+
+    // Switch screens
+    document.getElementById('quiz-screen').classList.add('hidden');
+    document.getElementById('results-screen').classList.remove('hidden');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    buildSolutionsReview();
+  }
+
+  function buildSolutionsReview() {
+    const list = document.getElementById('solutions-list');
+    list.innerHTML = '';
+
+    questions.forEach((q, idx) => {
+      const uAns = userAnswers[idx];
+      const isRight = (uAns === q.correct);
+      const card = document.createElement('div');
+      card.className = `p-5 rounded-2xl border text-right ${isRight ? 'bg-white border-emerald-200' : 'bg-white border-rose-200 shadow-sm'}`;
+
+      // Header row: question number + status badge
+      const head = document.createElement('div');
+      head.className = 'flex justify-between items-center mb-3';
+      const qLabel = document.createElement('span');
+      qLabel.className = 'font-bold text-slate-800 text-sm';
+      qLabel.innerText = `שאלה ${idx + 1} (${q.type.toUpperCase()})`;
+      const badge = document.createElement('span');
+      badge.className = isRight
+        ? 'bg-emerald-100 text-emerald-800 text-xs font-bold px-2.5 py-1 rounded-full'
+        : 'bg-rose-100 text-rose-800 text-xs font-bold px-2.5 py-1 rounded-full';
+      badge.innerText = isRight ? 'נכון (+1)' : (uAns === null ? 'לא נענה' : 'שגוי');
+      head.appendChild(qLabel);
+      head.appendChild(badge);
+
+      // Question text
+      const qText = document.createElement('div');
+      qText.className = 'en-text font-medium text-slate-900 mb-3 text-base';
+      qText.innerText = q.text;
+
+      // Options
+      const optWrap = document.createElement('div');
+      optWrap.className = 'space-y-2 en-text mb-4';
+      q.options.forEach((opt, oIdx) => {
+        let optStyle = "text-slate-600 border-slate-100 bg-slate-50";
+        let label = "";
+        if (oIdx === q.correct) {
+          optStyle = "bg-emerald-50 border-emerald-400 text-emerald-950 font-bold";
+          label = " ✅ (תשובה נכונה)";
+        } else if (oIdx === uAns && !isRight) {
+          optStyle = "bg-rose-50 border-rose-400 text-rose-950 font-medium";
+          label = " ❌ (התשובה שלך)";
+        }
+        const row = document.createElement('div');
+        row.className = `p-2.5 rounded-lg border text-sm ${optStyle}`;
+        row.innerText = `${oIdx + 1}. ${opt}${label}`;
+        optWrap.appendChild(row);
+      });
+
+      // Explanation
+      const exp = document.createElement('div');
+      exp.className = 'bg-slate-50 p-3.5 rounded-xl border border-slate-200 text-slate-700 text-xs leading-relaxed';
+      const expTitle = document.createElement('strong');
+      expTitle.className = 'text-indigo-900 block mb-1';
+      expTitle.innerText = '💡 הסבר ופתרון:';
+      const expBody = document.createElement('span');
+      expBody.innerText = q.explanation;
+      exp.appendChild(expTitle);
+      exp.appendChild(expBody);
+
+      card.appendChild(head);
+      card.appendChild(qText);
+      card.appendChild(optWrap);
+      card.appendChild(exp);
+      list.appendChild(card);
+    });
+  }
+
+  function toggleReviewMode() {
+    const area = document.getElementById('solutions-area');
+    area.classList.toggle('hidden');
+    isReviewMode = !area.classList.contains('hidden');
+    if (isReviewMode) {
+      area.scrollIntoView({ behavior: 'smooth' });
+    }
+  }
+
+  function restartQuiz() {
+    if (timerInterval) clearInterval(timerInterval);
+    currentQuestionIndex = 0;
+    userAnswers = new Array(100).fill(null);
+    flaggedQuestions = new Array(100).fill(false);
+    secondsElapsed = 0;
+    isReviewMode = false;
+
+    document.getElementById('timer-display').innerText = '⏱️ 00:00';
+    document.getElementById('current-q-num').innerText = '1';
+    document.getElementById('solutions-area').classList.add('hidden');
+    document.getElementById('results-screen').classList.add('hidden');
+    document.getElementById('quiz-screen').classList.add('hidden');
+    document.getElementById('welcome-screen').classList.remove('hidden');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
+</body>
+</html>
